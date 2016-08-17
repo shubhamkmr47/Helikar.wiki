@@ -9,12 +9,10 @@ The tool has been deployed and is currently in its beta phase.
 '''Tool: ''' http://129.93.136.33/ocpu/library/StatisticalPlatform/www/components.html
 
 == GSoC - 2016 ==
-{|
-|-
-| '''Participant: ''' || Shubham Kumar
-|-
-| '''Mentor:''' || Dr. Akram Mohammed
-|}
+
+'''Participant: '''   Shubham Kumar
+
+'''Mentor:''' Dr. Akram Mohammed
 
 Following are the salient features of the that are implemented in this project. Most of the features are successfully done and merged. While there are certain new features which were also introduced during the course of project. 
 
@@ -24,11 +22,11 @@ For, the complete list of commit, visit: https://github.com/shubhamkmr47/Helikar
 |-
 ! Commit Description !! Merged Status
 |-
-| [https://github.com/shubhamkmr47/Helikar/commit/b14a5dc932d37ddcf3126324a77be74afc6e4384 heirarichal clustring dendogram] || <center><span style="color:green">✔</span></center>
+| [https://github.com/shubhamkmr47/Helikar/commit/b14a5dc932d37ddcf3126324a77be74afc6e4384 heirarichal clustring dendogram] || ✔
 |-
 | [https://github.com/shubhamkmr47/Helikar/commit/af86925eab9c27348ea7fe782ae98a549a3952fd kmeans clustering] || <center><span style="color:green">✔</span></center>
 |-
-| [https://github.com/shubhamkmr47/Helikar/commit/a3c78cc10f0babe4090f45c58086817e057ee3a2 scatter matrix plot] || <center><span style="color:green">✔</span></center>
+| [https://github.com/shubhamkmr47/Helikar/commit/a3c78cc10f0babe4090f45c58086817e057ee3a2 scatter matrix plot] || <center><span style="color:red">✔</span></center>
 |-
 | [https://github.com/shubhamkmr47/Helikar/commit/b26d37ed485f1037bceddf4112616d26f6199d8f R integration with JS using OpenCPU] || <center><span style="color:green">✔</span></center>
 |-
