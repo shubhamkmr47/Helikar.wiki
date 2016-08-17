@@ -8,7 +8,7 @@ The tool has been deployed and is currently in its beta phase.
 
 '''Tool: ''' http://129.93.136.33/ocpu/library/StatisticalPlatform/www/components.html
 
-== Development ==
+== GSoC - 2016 ==
 
 '''Participant: '''   Shubham Kumar
 
